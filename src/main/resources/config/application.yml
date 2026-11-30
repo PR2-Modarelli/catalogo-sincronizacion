@@ -230,7 +230,7 @@ jhipster:
 catalogo:
   sync:
     enabled: ${CATALOGO_SYNC_ENABLED:false}
-    interval-ms: ${CATALOGO_SYNC_INTERVAL_MS:60000}
+    interval-ms: ${CATALOGO_SYNC_INTERVAL_MS:3600000}
   redis:
     host: ${CATALOGO_REDIS_HOST:}
     port: ${CATALOGO_REDIS_PORT:6379}

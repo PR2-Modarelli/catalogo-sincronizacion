@@ -23,7 +23,7 @@ public class RevisionCatalogoProgramada {
 
     @Scheduled(
             initialDelayString = "${catalogo.sync.initial-delay-ms:5000}",
-            fixedDelayString = "${catalogo.sync.interval-ms:60000}")
+            fixedDelayString = "${catalogo.sync.interval-ms:3600000}")
     public void revisar() {
         try {
             servicio.sincronizar();
